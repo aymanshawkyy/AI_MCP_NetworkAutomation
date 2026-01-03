@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "splunk": {
+      "command": "poetry",
+      "env": {
+        "SPLUNK_HOST": "localhost",
+        "SPLUNK_PORT": "8089",
+        "SPLUNK_USERNAME": "ayman",
+        "SPLUNK_PASSWORD": "P@ssw0rd",
+        "SPLUNK_SCHEME": "https",
+        "VERIFY_SSL": "false"
+      },
+      "args": [
+        "--directory",
+        "/home/ayman/PyCharmMiscProject/MCP/SplunkMCP/splunk_mcp.py",
+        "run",
+        "python",
+        "splunk_mcp.py",
+        "stdio"
+      ]
+    }, "mcpServers": {
+    "router_mcp": {
+      "command": "python",
+      "args": [
+        "D:/NetworkAutomation/router_mcp/router_mcp.py"
+      ]
+    }
+  },
+    "meraki": {
+      "command": "uv",
+      "env": {
+        "MERAKI_KEY": "6098e945d6f56ff41d4b063c1b3da88a9738eabf",
+        "FASTMCP_PORT": "5001"
+      },
+      "args": [
+        "--directory",
+        "/home/ayman/PyCharmMiscProject/MCP/MerakiMCP/meraki_mcp.py",
+        "run",
+        "python",
+        "meraki_mcp.py",
+        "stdio"
+      ]
+    }
+  }
+}
